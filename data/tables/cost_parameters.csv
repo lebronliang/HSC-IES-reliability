@@ -1,0 +1,8 @@
+parameter,value
+gas_USD_per_m3,0.2
+wind_USD_per_MWh,40.0
+solar_USD_per_MWh,35.0
+gas_shortfall_USD_per_m3,2.0
+power_shortfall_USD_per_MWh,1000.0
+gas_DR_USD_per_m3,0.1
+power_DR_USD_per_MWh,100.0

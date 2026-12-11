@@ -1,0 +1,13 @@
+coupling_id,type,gas_node,power_bus,asset_id,coefficient,winter_limit_factor,summer_limit_factor,power_capacity_MW,energy_capacity_MWh,event_duration_h,initial_soc_ratio,min_soc_ratio,charge_efficiency,discharge_efficiency
+C001,gas_to_power,G015,P012,GEN_GAS_EAST_CC,0.174,0.55,1.0,,,,,,,
+C002,gas_to_power,G014,P021,GEN_GAS_NORTH_CT,0.205,0.45,1.0,,,,,,,
+C003,gas_to_power,G016,P024,GEN_GAS_SOUTH_CT,0.205,0.55,1.0,,,,,,,
+C004,gas_to_power,G011,P013,GEN_CHP_CORE,0.155,0.85,0.95,,,,,,,
+C005,power_to_gas,G004,P001,GE003,0.015,1.0,1.0,,,,,,,
+C006,power_to_gas,G005,P002,GE004,0.014,1.0,1.0,,,,,,,
+C007,storage_support,,P017,STOR_H2BAT_SOUTH,570.0,1.0,1.0,570.0,13680.0,12.0,0.5,0.1,0.75,0.55
+C008,industrial_gas_load,G013,P010,East_Industrial_Load,1.0,0.85,0.65,,,,,,,
+C009,critical_gas_load,G011,P005,Hospital_CHP_Load,1.0,1.0,1.0,,,,,,,
+C010,electric_backup,G014,P008,Data_Center_Backup,1.0,0.9,0.95,,,,,,,
+C011,citygate_load,G010,P009,North_Residential,1.0,1.0,0.8,,,,,,,
+C012,citygate_load,G012,P014,South_Residential,1.0,1.0,0.8,,,,,,,

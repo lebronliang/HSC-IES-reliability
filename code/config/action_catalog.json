@@ -1,0 +1,303 @@
+{
+  "actions": [
+    {
+      "action_id": "A000",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "109fe7f785199ef032b81205a35ae9b085ebeede015dbbcb76c31c7f011a572a"
+    },
+    {
+      "action_id": "A001",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "ba7f7309b7f57ebe88769282d2f307fdedcdf74c3995b932af598a73a5242040"
+    },
+    {
+      "action_id": "A002",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "664e9de5182c2f8896bc62cf078ab545e4da361d57828ac555528c78230a5d82"
+    },
+    {
+      "action_id": "A003",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "d441170b40c9b8c7ece036bb592eb7556d628a960f286391969d5838275c4a40"
+    },
+    {
+      "action_id": "A004",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "4d152e4efe5ef39599ccf7196cddb2fe10f7db13ebd6fb87444a75e76f1cfa4c"
+    },
+    {
+      "action_id": "A005",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "9be5ffac7563e8bee863885a367df85b2b645f29085f2eb7881ca4441edfc474"
+    },
+    {
+      "action_id": "A006",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "d1632eb1d5ce5139d8747eda87f44985cdfac34670f53a52d118097c6b8a38b1"
+    },
+    {
+      "action_id": "A007",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "e9ba332487f511247312642caf5d5274dafd3b7833622d88f6cf56d6380c8e51"
+    },
+    {
+      "action_id": "A008",
+      "gas_price_residential": 1.0,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "01d6f67876f6e8a2ea5402e0562f957eb4492ed4ad85be524a4602fe71e9b314"
+    },
+    {
+      "action_id": "A009",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "62118277f5a9b69d7ab039b1f1291872c64639808fa4c587d29238efe9b80b37"
+    },
+    {
+      "action_id": "A010",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "67d1a76da608deec89c0956267c226ea7129d86d22709a935200d31635f87e76"
+    },
+    {
+      "action_id": "A011",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "3bb3a78b13f30ce41dbb62d76a46a4ff3c0110ee5c8485132c178d320f061e24"
+    },
+    {
+      "action_id": "A012",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "74f38191ddec1a99c3901fc3bf70c5279300daacbfd8d6f8fa2ef66a615a5884"
+    },
+    {
+      "action_id": "A013",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "25cc5f0e2100c982c0eaa43578f62a8a8fdf7d2bd9abff48e807e8c22be325cc"
+    },
+    {
+      "action_id": "A014",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "01eef3bb17795fe2ccd143f98b953b3f322addca78653611d60090462749ad83"
+    },
+    {
+      "action_id": "A015",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "276f209d091c10c9077572a52c82eed1b137b579b59b23810260a8ceb1ffb5d4"
+    },
+    {
+      "action_id": "A016",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "bf779d7dfb5eabf61f90215c6db3ff8a92c02164f50c9d265653733d6a4ad1cd"
+    },
+    {
+      "action_id": "A017",
+      "gas_price_residential": 1.2,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "7567f0c91f9fb6092881d62d8e02180559fa15706f107da0e3e360883e9a5fed"
+    },
+    {
+      "action_id": "A018",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "9d835446f86ad91169f2c7cae2e2e387454b5bcea529b5c1b30be0c5822f412a"
+    },
+    {
+      "action_id": "A019",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "44c704c31b11d20f3aad60c1911527ef6fef8de4d7a6e48c9841aa84cd2d3c38"
+    },
+    {
+      "action_id": "A020",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.0,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "dcf78f182b8db47d5d9395fd3e81614c705b7cbd5ada2082ea5c3ca83e5e4eef"
+    },
+    {
+      "action_id": "A021",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "59692287163ec4467eb80c6af81375625ca6864c2e67967369197d2927f6c78c"
+    },
+    {
+      "action_id": "A022",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "9c85ce6f343fcd085a56049352a420b9ca46bb9a16c72a55bb4d3b4e64afbb72"
+    },
+    {
+      "action_id": "A023",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.1,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "5aea1a6e0aaf2496960f4606e6f2d816a5358967feb6b24e9e95585ff4894eec"
+    },
+    {
+      "action_id": "A024",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.0,
+      "case_sha256": "65a029f64565901bc1ac2fbfb8aa28d03290a8a1556073d2e4c04eb776cbf607"
+    },
+    {
+      "action_id": "A025",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.05,
+      "case_sha256": "b13f6384f5ffa3edfcdada897d9d2a22c45a54878a3ea78230d1e504e93f7af8"
+    },
+    {
+      "action_id": "A026",
+      "gas_price_residential": 1.4,
+      "gas_price_industrial": 1.2,
+      "gas_price_power_generation": 1.0,
+      "power_price": 1.1,
+      "case_sha256": "2e0922b99ab014f0b37de9dcb8c72c296e42b4632aa3e586bc12640cc2b884ff"
+    }
+  ],
+  "candidate_scenario": {
+    "provenance": "hypothetical_mechanism_benchmark_not_observed",
+    "source_capacity_case": "b1fc7dcb3796932918dd359043baac4e1e2789f14df517f4476628238729e700",
+    "summer_gas_source_scale": 0.95,
+    "winter_gas_source_scale": 0.95,
+    "summer_residential_gas_min_multiplier": 0.9,
+    "summer_residential_gas_prior_floor": 0.96,
+    "gas_residential_price_grid": [
+      1.0,
+      1.2,
+      1.4
+    ],
+    "gas_industrial_price_grid": [
+      1.0,
+      1.1,
+      1.2
+    ],
+    "power_price_grid": [
+      1.0,
+      1.05,
+      1.1
+    ],
+    "elasticity_unchanged": true,
+    "industrial_gas_min_multiplier": 0.98,
+    "protected_peak_demand_unchanged": true,
+    "targets_unchanged": true,
+    "generator_rating_MW": 4500.0,
+    "nonbinding_internal_transport": true,
+    "hydrogen_rule": "causal renewable buffer; actual renewable surplus only; no initial usable energy",
+    "dispatch_weights": "equal total terminal weight per domain; equal gas/power/IES system weights",
+    "declared_supply_scale_screen": [
+      1.0,
+      0.95,
+      0.9,
+      0.85
+    ],
+    "selection_rule": "Screen all declared scales. Use only exploratory/training data for feasibility selection; preserve all outcomes. Freeze before MAPPO and independent validation.",
+    "interpretation": "Resource adequacy sensitivity, not evidence that nominal source data were wrong; expanded optional summer residential flexibility is a separate explicit assumption."
+  },
+  "data_only_sensitivity": {
+    "base": "archive/ies_coordination_final_20261027",
+    "baseline_catalog": "440ea457455ecd09acc2540a70632a18c14905401d509a77a4a7638777965302",
+    "summer_power_demand_multiplier": 1.22,
+    "winter_gas_source_multiplier": 1.1,
+    "winter_power_demand_multiplier": 1.4,
+    "summer_gas_source_multiplier": 1.23,
+    "summer_residential_gas_demand_multiplier": 2.0,
+    "winter_renewable_availability_multiplier": 0.25,
+    "winter_industrial_power_demand_multiplier": 0.75,
+    "winter_power_total_preserved_when_redistributing": true,
+    "multipliers_relative_to": "20261027 final scenario, already at 95% peak gas source budget",
+    "load_shape": "broad",
+    "scope": "synthetic data-only sensitivity, not observed regional data",
+    "model_unchanged": true,
+    "targets_unchanged": true,
+    "elasticities_unchanged": true,
+    "action_grid_unchanged": true,
+    "failures_unchanged": true,
+    "hydrogen_unchanged": true,
+    "code": {
+      "runtime.py": "2077f7eb280f2b35fd596f6aca974cd5e46498401bc4349f0d9bac15413d8264",
+      "case_codec.py": "01a5903248229f8e8e7963e244252fae0c69f1105759e097224a3a58792e5743",
+      "fault_sampling.py": "d71bcb00a2ced7f1b1ee23b096bf0c58e85285c3d49b50b9ce777f20cc9f5083",
+      "engine/event_controller_v4.py": "179d34867e43d9125bf0bd71eebe94c8c93fad8dfd54e39199692ee826a908ff",
+      "engine/integrated_storage.py": "c588c029f723b1eeb21f977ac91d20886ec791478098b85f97653a0bf72fbe04",
+      "engine/dispatch_engine.py": "c19bba193b72b84136ad406d8115cc6d0f4de6b357c8afb13eeace854f8bab52",
+      "engine/physical_simulation_ready.py": "804d1e736aaded016db71e0a7a3f226adb747bd172454e8abc880293037cde1c",
+      "engine/joint_model.py": "db89838ff3a85bf876485aabcdd29ec1b9ca399af3762c55dfe0349ad757678b",
+      "engine/summer_bound_models.py": "3ee394af4e3af06fe0db3f9d86df636406abb5b13ee5c3fd99cf5a477a97c074",
+      "engine/price_feasibility_bounds.py": "e23e70b9d8ccfef94f638e49ac22a40f1fa5449a9f452f08963fbaca7b1fe620",
+      "engine/stage1_evidence_bn_learning.py": "2d0921cbdfa9eca1d24dcaa7294435213396ffa09fc387505ec4d4f95cc2281a",
+      "engine/coupled_dispatch.py": "4f0e382e578cef3c4ce1a03a99864b90b7b1349756b8ea2fddc4af9ca282b565",
+      "engine/charging_flow.py": "430934a3ff9d0105f2c4044eec07075587edf60a080780ffdba7e1066cb0b66f",
+      "engine/scenario_v12.py": "9decf44b230edade95f05f7c89605daa0b4423f08de8b192a0358c2b2b512328",
+      "engine/fuel_market.py": "95d6504ab2d375fbea920abf6317a714fa4df48a7d5358af394752b1d5b01d93",
+      "engine/experiment_v14.py": "5ef3943511e91c3e027f52e0ed1b8a4ad9463267baf693ff6a273668e4455cfa",
+      "engine/solver_options.py": "1030b57665ebf1dea70fdc267976e421b4e0d45eb3902dfda1ebaed00af91b00",
+      "policy_stage.py": "b5c647b9a421ae479f2bd3a839ef2dcc264a92f1bfdef36f35ec88d430ebf670",
+      "bn_stage.py": "2dcf9911a86f98fcca2f93e1daa213d33a2897bfe72a281c41aadabb8f907060",
+      "price_response.py": "9f7bff5449d355a7d457286ea44a13c2c6f33c14dec5250149e6c2e8797bc651",
+      "seasonal_rules.py": "c2c0c8017de0a5b90fe9f0663d68de77232352d55ece1787cc1aa2465223e959"
+    }
+  }
+}

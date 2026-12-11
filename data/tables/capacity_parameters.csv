@@ -1,0 +1,11 @@
+parameter,value
+generator_rating_MW,4500.0
+power_line_rate_MW,7172.604186891522
+gas_pipe_rate_1000m3_per_h,9108.0
+peak_original_power_MW,2038.2197043241893
+maximum_gas_source_1000m3_per_h,1324.8000000000002
+gas_sources_changed,False
+renewable_sources_changed,False
+storage_changed,False
+full_component_outages_retained,True
+thresholds_changed,False

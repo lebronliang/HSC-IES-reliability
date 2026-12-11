@@ -1,0 +1,22 @@
+# Environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated study outputs
+runs/
+outputs/
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

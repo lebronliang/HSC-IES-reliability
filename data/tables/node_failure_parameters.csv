@@ -1,0 +1,8 @@
+domain,node_id,failure_probability,disrupted_capacity_factor
+gas,3,0.005,0.4
+gas,6,0.005,0.4
+gas,7,0.005,0.4
+gas,8,0.005,0.4
+gas,9,0.005,0.4
+gas,18,0.005,0.4
+power,1,0.005,0.4

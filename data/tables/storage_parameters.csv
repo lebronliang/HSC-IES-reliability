@@ -1,0 +1,2 @@
+power_bus,power_capacity_MW,energy_capacity_MWh,event_duration_h,initial_soc_ratio,min_soc_ratio,charge_efficiency,discharge_efficiency
+17,570.0,13680.0,12.0,0.5,0.1,0.75,0.55
